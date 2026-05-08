@@ -1,2 +1,2 @@
 # eliz-healgenetix-frontend
-Eliz Yazılım için; Healgenetix özel front-end uygulaması.
+Eliz Yazılım için; HealgenetiX özel front-end uygulaması.
