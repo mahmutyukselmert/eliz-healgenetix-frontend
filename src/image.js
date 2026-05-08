@@ -25,8 +25,7 @@ await fs.cp('src/images', 'dist/assets/images', {
   }
 });
 
-/* bu kod silme için dev aşamasında silinmesin
+/* bu kod silme için dev aşamasında silinmesin */
 await Promise.all(
-	files.map(file => fs.unlink(file.sourcePath))
+  files.map(file => fs.unlink(file.sourcePath))
 );
-*/
