@@ -1,0 +1,242 @@
+@use "_variables.scss" as *;
+
+#carouselSlider {
+    height: 43.75rem;
+    background-color: #fff;
+    position: relative;
+
+    &.carousel-fade {
+        .carousel-item-next.carousel-item-start,
+        .carousel-item-prev.carousel-item-end {
+            z-index: 1 !important;
+            opacity: 1 !important;
+            transition: none !important;
+        }
+        .active.carousel-item-start,
+        .active.carousel-item-end {
+            z-index: 2 !important;
+            opacity: 0 !important;
+            transition: opacity 0.8s ease-in-out !important;
+        }
+    }
+
+    &.carousel-zoom-fade { // zoom fade soldan sağa
+        .carousel-item {
+            transition: transform 0.8s ease-in-out, opacity 0.8s ease-in-out !important;
+        }
+        .carousel-item-next.carousel-item-start,
+        .carousel-item-prev.carousel-item-end {
+            z-index: 1 !important;
+            opacity: 1 !important;
+            transform: scale(1) !important;
+        }
+        .active.carousel-item-start,
+        .active.carousel-item-end {
+            z-index: 2 !important;
+            opacity: 0 !important;
+            transform: scale(1.05) !important;
+        }
+    }
+
+    &.carousel-fade-up {
+        .carousel-item {
+            transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.8s ease-out !important;
+        }
+        .carousel-item-next:not(.carousel-item-start),
+        .carousel-item-prev:not(.carousel-item-end) {
+            transform: translateY(3rem) !important;
+            opacity: 0 !important;
+        }
+        .carousel-item-next.carousel-item-start,
+        .carousel-item-prev.carousel-item-end {
+            z-index: 1 !important;
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+        .active.carousel-item-start,
+        .active.carousel-item-end {
+            z-index: 2 !important;
+            opacity: 0 !important;
+            transform: translateY(-3rem) !important;
+        }
+    }
+
+    &.carousel-fade-down {
+        .carousel-item {
+            transition: transform 0.8s cubic-bezier(0.25, 0.8, 0.25, 1), opacity 0.8s ease-out !important;
+        }
+        .carousel-item-next:not(.carousel-item-start),
+        .carousel-item-prev:not(.carousel-item-end) {
+            transform: translateY(-3rem) !important;
+            opacity: 0 !important;
+        }
+        .carousel-item-next.carousel-item-start,
+        .carousel-item-prev.carousel-item-end {
+            z-index: 1 !important;
+            opacity: 1 !important;
+            transform: translateY(0) !important;
+        }
+        .active.carousel-item-start,
+        .active.carousel-item-end {
+            z-index: 2 !important;
+            opacity: 0 !important;
+            transform: translateY(3rem) !important;
+        }
+    }
+
+    .carousel-inner {
+        height: 100%;
+
+        .carousel-item {
+            height: 100%;
+
+            .hero-heading {
+                padding: 5rem 0;
+            }
+
+            .hero-title {
+                font-size: 3rem;
+                font-weight: 700;
+                color: var(--primary);
+                line-height: 1.2;
+            }
+
+            .hero-desc p {
+                font-size: 1.25rem;
+                color: #333;
+            }
+
+            .hero-media-box {
+                position: absolute;
+                top: 0;
+                right: 0;
+                width: 45%;
+                height: 41rem;
+                border-radius: 0;
+                border-bottom-left-radius: 12.5rem;
+                overflow: hidden;
+                background-color: transparent;
+                box-shadow: 0 1rem 30px rgba(157, 226, 246, 0.59);
+
+                img {
+                    width: 100%;
+                    height: 100%;
+                    object-fit: cover;
+                }
+
+                .video-container {
+                    position: absolute;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+
+                    video {
+                        width: 100%;
+                        height: 100%;
+                        object-fit: cover;
+                        pointer-events: none;
+                    }
+
+                    iframe {
+                        position: absolute;
+                        top: 50%;
+                        left: 50%;
+                        width: 180%;
+                        height: 180%;
+                        transform: translate(-50%, -50%);
+                        pointer-events: none;
+                    }
+                }
+            }
+        }
+    }
+
+    .carousel-controls-wrapper {
+        position: absolute;
+        bottom: 4rem;
+        left: 0;
+        width: 100%;
+        z-index: 10;
+        pointer-events: none;
+
+        .carousel-c-prev,
+        .carousel-c-next {
+            pointer-events: auto;
+            background-color: transparent;
+            border: 0;
+            padding: 0;
+            width: 2rem;
+            height: 2rem;
+            font-size: 2rem;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            transition: all 0.3s ease-in-out;
+            color: var(--bs-secondary);
+        }
+        .carousel-c-prev:hover {
+            transform: translateX(-5px);
+        }
+        .carousel-c-next:hover {
+            transform: translateX(5px);
+        }
+    }
+
+    @media (max-width: 1440px) {
+        height: 40rem;
+        .carousel-inner .carousel-item {
+            .hero-title {
+                font-size: 2.5rem;
+            }
+            .hero-media-box {
+                height: 35rem;
+            }
+        }
+    }
+
+    /* Mobil Görünüm */
+    @media (max-width: 991.98px) {
+        height: auto;
+        min-height: max-content;
+
+        .carousel-inner .carousel-item {
+            padding: 0rem 1rem 5rem;
+
+            .hero-heading {
+                padding: 1.5rem 0;
+            }
+
+            .hero-media-box {
+                position: relative;
+                height: 25rem;
+                border-radius: 2rem;
+                margin-top: 3rem;
+                width: 100%;
+            }
+
+            .carousel-caption {
+                position: relative;
+                text-align: center !important;
+
+                .btn-grup {
+                    flex-direction: column;
+                    gap: 1rem;
+                    .btn {
+                        width: 100%;
+                        margin: 0 !important;
+                    }
+                }
+            }
+        }
+
+        .carousel-controls-wrapper {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            margin: 0 auto;
+            width: max-content;
+        }
+    }
+}

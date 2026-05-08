@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Heal GenetiX</title>
+
+<link rel="preload" href="assets/fonts/sora-v17-latin-ext-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/sora-v17-latin-ext-500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/sora-v17-latin-ext-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/sora-v17-latin-ext-700.woff2" as="font" type="font/woff2" crossorigin>
+
+<link rel="stylesheet" href="assets/css/main.css" />
+<meta name="description" content="Heal Genetix" />
+<meta name="keywords" content="Heal Genetix" />
+
+<link rel="icon" type="image/png" href="assets/favicon/favicon-96x96.png" sizes="96x96" />
+<link rel="icon" type="image/svg+xml" href="assets/favicon/favicon.svg" />
+<link rel="shortcut icon" href="assets/favicon/favicon.ico" />
+<link rel="apple-touch-icon" sizes="180x180" href="assets/favicon/apple-touch-icon.png" />
+<meta name="apple-mobile-web-app-title" content="HealgenetiX" />
+<link rel="manifest" href="assets/favicon/site.webmanifest" />
+
+<!-- JSON içeriği örnek olarak siteye uygun koydum, logo tam url olmalı, site url vs bilgileri de öyle, iletişim ve adres bilgileri ve her şey site yayına alırken statik olarak doğru bilgilerin girilmesi fayda sağlar. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalOrganization",
+  "name": "HealgenetiX",
+  "alternateName": "Heal GenetiX",
+  "url": "#",
+  "logo": "heal-genetix-logo.webp",
+  "description": "HealgenetiX, genetik araştırmalar, biyoteknoloji ve klinik çözümler alanında faaliyet gösteren bir sağlık teknolojileri şirketidir.",
+  "telephone": "+90 312 444 23 58",
+  "email": "info@healgenetix.com.tr",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "...",
+    "addressLocality": "Ankara",
+    "postalCode": "...",
+    "addressCountry": "TR"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+90 312 444 23 58",
+      "contactType": "customer service",
+      "areaServed": "TR",
+      "availableLanguage": ["Turkish", "English"]
+    }
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/",
+    "https://www.instagram.com/",
+    "https://www.facebook.com/",
+    "https://www.youtube.com/",
+    "https://twitter.com/"
+  ]
+}
+</script>
+</head>
+
+<body>
+    <header class="header-main w-100">
+    <nav class="navbar navbar-expand-lg">
+        <div class="container px-0">
+
+            <div class="logo-wrapper">
+                <a class="navbar-brand mx-auto" href="./">
+                    <img src="./assets/images/heal-genetix-logo.webp" class="img-fluid" alt="Logo" height="110"
+                        width="345" data-scrolledimage="./assets/images/heal-genetix-logo.webp">
+                </a>
+            </div>
+
+            <button class="navbar-toggler custom-toggler collapsed" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarNav" onclick="window.scrollTo({ top: 0, behavior: 'smooth' });">
+                <i class="icon-close-large menu-close-icon"></i>
+                <i class="icon-menu-hamburger menu-open-icon"></i>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto me-lg-4">
+                    <li class="nav-item dropdown custom-dropdown-menu">
+                        <a href="kurumsal-hakkimizda.html" class="nav-link dropdown-toggle" id="navbarDropdown">
+                            <span>Kurumsal</span>
+                            <i class="icon-angle-down"></i>
+                        </a>
+                        <ul class="dropdown-menu outer-triangle">
+                            <li><a class="dropdown-item" href="kurumsal-hakkimizda.html">Hakkımızda</a></li>
+                            <li><a class="dropdown-item" href="#">Vizyon & Misyon</a></li>
+                            <li><a class="dropdown-item" href="#">Değerlerimiz</a></li>
+                            <li><a class="dropdown-item" href="kurumsal-iletisim.html">Bize Ulaşın</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item"><a href="urunler.html" class="nav-link">Ürünler</a></li>
+                    <li class="nav-item"><a href="arge.html" class="nav-link">Ar-Ge</a></li>
+                    <li class="nav-item"><a href="klinik-calismalar.html"
+                            class="nav-link">Klinik Çalışmalar</a></li>
+                    <li class="nav-item"><a href="haberler.html" class="nav-link">Haberler</a>
+                    </li>
+                    <li class="nav-item"><a href="kurumsal-iletisim.html"
+                            class="nav-link">İletişim</a></li>
+                </ul>
+                <ul class="navbar-nav language-wrapper">
+                    <li class="nav-item">
+                        <a href="#" class="text-decoration-none nav-link">EN</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+<!-- /.header-main -->
+    <main class="dna-theme">
+        <section class="hero" id="homeHero">
+    <div id="carouselSlider" class="carousel slide carousel-zoom-fade" data-module="smart-slider">
+        <div class="carousel-inner">
+
+            <div class="carousel-item active" data-type="image" data-interval="3000">
+                <div class="container h-100">
+                    <div class="row align-items-start h-100">
+                        <div class="col-lg-7 pe-lg-5 hero-heading">
+                            <strong class="hero-title d-block mb-4">
+                                Genetiğin Gücüyle Sağlığın Geleceğini Yeniden Tanımlıyoruz.
+                            </strong>
+                            <div class="hero-desc mb-5 pe-lg-5">
+                                <p>İleri biyoteknoloji, gen terapileri ve hedefe yönelik ilaç geliştirme çözümleri.</p>
+                            </div>
+                            <div class="btn-grup">
+                                <a href="urunlerimiz.html" class="btn btn-info rounded-4 px-3 py-2 me-3">
+                                    Ürünlerimizi İnceleyin
+                                </a>
+                                <a href="#" class="btn btn-outline-info rounded-4 px-3 py-2">
+                                    Ar-Ge Programları
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 p-0">
+                            <div class="hero-media-box">
+                                <img src="assets/images/dna-strand-floating-froth.webp" class="img-fluid" alt="Hero">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-type="video">
+                <div class="container h-100">
+                    <div class="row align-items-start h-100">
+                        <div class="col-lg-7 pe-lg-5 hero-heading">
+                            <strong class="hero-title d-block mb-4">
+                                Genetik Bilimde İnovatif Yaklaşımlar.
+                            </strong>
+                            <div class="hero-desc mb-5 pe-lg-5">
+                                <p>Sağlık teknolojilerinde geleceğin standartlarını bugün belirliyoruz.</p>
+                            </div>
+                            <div class="btn-grup">
+                                <a href="urunlerimiz.html" class="btn btn-info rounded-4 px-3 py-2 me-3">
+                                    Ürünlerimizi İnceleyin
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5 p-0">
+                            <div class="hero-media-box">
+                                <div class="video-container">
+                                    <video muted playsinline preload="metadata">
+                                        <source src="assets/media/hero-video.mp4" type="video/mp4">
+                                        Tarayıcınız video etiketini desteklemiyor.
+                                    </video>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item" data-type="youtube">
+                <div class="container h-100">
+                    <div class="row align-items-start h-100">
+                        <div class="col-lg-7 pe-lg-5 hero-heading">
+                            <strong class="hero-title d-block mb-4">
+                                Genetik Bilimde İnovatif Yaklaşımlar.
+                            </strong>
+                            <div class="hero-desc mb-5 pe-lg-5">
+                                <p>Sağlık teknolojilerinde geleceğin standartlarını bugün belirliyoruz.</p>
+                            </div>
+                            <div class="btn-grup">
+                                <a href="urunlerimiz.html" class="btn btn-info rounded-4 px-3 py-2 me-3">
+                                    Ürünlerimizi İnceleyin
+                                </a>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="hero-media-box">
+                                <div class="video-container">
+                                    <iframe
+                                        src="https://www.youtube.com/embed/LCYRL-1Yvyk?autoplay=1&mute=1&controls=0&loop=1&playlist=LCYRL-1Yvyk"
+                                        frameborder="0" allowfullscreen></iframe>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="carousel-controls-wrapper">
+            <div class="container">
+                <div class="d-flex gap-3 mt-4">
+                    <button class="carousel-c-prev" type="button" data-bs-target="#carouselSlider" data-bs-slide="prev"
+                        aria-label="Önceki">
+                        <i class="bi bi-arrow-left-square"></i>
+                    </button>
+                    <button class="carousel-c-next" type="button" data-bs-target="#carouselSlider" data-bs-slide="next"
+                        aria-label="Sonraki">
+                        <i class="bi bi-arrow-right-square"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+        <section class="corporate-section py-5">
+  <div class="overlay-effect overlay-effect-top-right"></div>
+  <div class="overlay-effect overlay-effect-bottom-left"></div>
+  <div class="container">
+
+    <div class="row align-items-center mb-5 pb-3">
+
+      <div class="col-lg-4 mb-4 mb-lg-0 scroll-reveal-top">
+        <div class="corporate-img-wrapper">
+          <img src="assets/images/scientist-lab.webp" alt="HealgenetiX Ar-Ge" class="img-fluid w-100">
+        </div>
+      </div>
+
+      <div class="col-lg-8 ps-lg-5 scroll-reveal-bottom">
+        <h2 class="corporate-title">
+          HealgenetiX
+          <q>Innovation for Health</q>
+        </h2>
+
+        <p class="corporate-lead fw-bold">
+          HealgenetiX, modern tıbbın en kritik kırılma noktasında konumlanan; genetik bilim, biyoteknoloji ve ileri ilaç
+          geliştirme süreçlerini bir araya getiren yenilikçi bir sağlık teknolojileri firmasıdır.
+        </p>
+
+        <p class="corporate-text">
+          Şirketimiz, insan sağlığını güçlendiren çözümleri bilimin en ileri seviyesiyle üretmeyi amaçlayan, araştırma
+          odaklı bir Ar-Ge kültürü üzerine inşa edilmiştir.
+        </p>
+
+        <a href="kurumsal-profil.html" class="btn btn-outline-info rounded-4 px-3 py-2">Kurumsal Profilimiz</a>
+      </div>
+
+    </div>
+
+    <div class="row g-4 mb-5">
+
+      <div class="col-lg-4 col-md-6">
+        <div class="feature-card">
+          <h4>Genetik Tabanlı Tedaviler</h4>
+          <p>Hedefe yönelik, kişiselleştirilmiş ilaç çözümleri.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="feature-card">
+          <h4>Güçlü Ar-Ge Altyapısı</h4>
+          <p>Yapay zekâ destekli ilaç tasarım platformları.</p>
+        </div>
+      </div>
+
+      <div class="col-lg-4 col-md-6">
+        <div class="feature-card">
+          <h4>Klinik ve Bilimsel Güvenirlik</h4>
+          <p>Uluslararası standartlarla uyumlu klinik doğrulama süreçleri.</p>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+        <section class="products-section-intro">
+    <div class="container">
+        <div class="row justify-content-between g-0">
+
+            <div class="col-lg-6 left-panel position-relative d-flex align-items-center justify-content-center pe-5 py-5 py-lg-0">
+                <div class="content-box pe-lg-4 text-center text-lg-start">
+
+                    <h2 class="section-title text-start mb-4">
+                        <strong class="fw-bold">HealgenetiX</strong>
+                        <span class="fw-light order-1">Ürünlerimiz</span>
+                    </h2>
+
+                    <div class="section-subtitle">
+                        <q>Bilimle Güçlenen Akıllı Tedaviler</q>
+                    </div>
+
+                    <div class="content">
+                        <p>HealgenetiX, genetik bilimi, biyoteknoloji ve modern ilaç geliştirme yöntemlerini
+                        birleştirerek, yüksek etki düzeyine sahip yenilikçi tedavi çözümleri sunar. Ürün
+                        portföyümüz; kronik hastalıklar, nadir genetik rahatsızlıklar, onkoloji ve immünoloji
+                        alanlarına odaklanmaktadır.</p>
+                    </div>
+
+                    <a href="#" class="btn btn-outline-info rounded-4 px-4 py-2">Ürünlerimiz</a>
+                </div>
+            </div>
+
+            <div class="col-lg-6 right-panel bg-white d-flex align-items-center justify-content-center p-4 ps-lg-5">
+                <div class="products-scroll-area w-100 pe-4">
+
+                    <div class="product-item">
+                        <h4 class="product-title">GenomX Therapeutics™</h4>
+                        <p class="product-desc">Hedefe Yönelik Gen Terapisi Platformu</p>
+                    </div>
+
+                    <div class="product-item">
+                        <h4 class="product-title">ImmuneRegen™</h4>
+                        <p class="product-desc">Bağışıklık Sistemi Modülatörleri</p>
+                    </div>
+
+                    <div class="product-item">
+                        <h4 class="product-title">OncoGeneX™</h4>
+                        <p class="product-desc">Onkoloji Odaklı Moleküler Tedavi Serisi</p>
+                    </div>
+
+                    <div class="product-item">
+                        <h4 class="product-title">NeuroHeal™</h4>
+                        <p class="product-desc">Nörolojik Hastalıklar İçin İleri Biyoteknolojik Moleküller</p>
+                    </div>
+
+                    <div class="product-item">
+                        <h4 class="product-title">BioPatch™ Genetik Analiz Kiti</h4>
+                        <p class="product-desc">Bireysel Gen Haritası Çıkartan Klinik Diagnostik Ürün</p>
+                    </div>
+
+                    <div class="product-item">
+                        <h4 class="product-title">PureHeal™</h4>
+                        <p class="product-desc">İmmün Destek & Yaşam Kalitesi Ürünleri</p>
+                    </div>
+
+                    <div class="product-item">
+                        <h4 class="product-title">LabCell™</h4>
+                        <p class="product-desc">Hücre Kültürü ve Laboratuvar Araştırma Ürünleri</p>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</section>
+
+        <section class="arge-section py-5">
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-6">
+                <div class="section-heading">
+                    <strong>HealgenetiX</strong>
+                    <h2>AR-GE</h2>
+                </div>
+                <h3 class="text-blue fw-medium fs-1">Bilimsel Mükemmellik İçin Gelişmiş Araştırma Ekosistemi</h3>
+                <div class="content fw-light">
+                    <p>HealgenetiX, laboratuvarlarında hücresel biyoloji, genomik, CRISPR teknolojileri, yapay zekâ
+                        destekli molekül keşfi ve biyoinformatik analizlerini bir arada yürütür. Bilimsel inovasyonu
+                        merkeze alarak daha hızlı ve etkin tedaviler geliştiriyoruz.</p>
+                </div>
+            </div>
+            <div class="col-lg-4 offset-lg-2 right-image">
+                <img src="assets/images/arge-5737.webp" class="img-fluid" alt="">
+            </div>
+        </div>
+    </div>
+</section>
+         
+        <section class="blogs-slider-section scroll-reveal py-5 mb-5">
+    <div class="container">
+        <div class="section-heading">
+            <strong>HealgenetiX</strong>
+            <h2>HABERLER & BLOG</h2>
+        </div>
+
+        <div class="slider-main-wrapper" id="BlogCarouselEmbla">
+            <div class="embla__viewport scroll-reveal-right">
+                <div class="embla__container">
+
+                    <div class="embla__slide">
+                        <article class="blog-card">
+                            <a href="haber-detay.html" class="card-image-link">
+                                <div class="image-wrapper">
+                                    <img src="assets/images/blog-1.webp" alt="">
+                                </div>
+                            </a>
+                            <div class="card-content">
+                                <h4 class="card-title">
+                                    <a href="haber-detay.html">Gen Terapisi: Modern Tıbbın Geleceğini Şekillendiren Devrim</a>
+                                </h4>
+                                <p class="card-excerpt">
+                                    Gen terapisi, insan sağlığının geleceğini kökten değiştirecek en güçlü bilimsel
+                                    atılımlardan biri olarak kabul ediliyor. Hastalıkların yalnızca semptomlarını
+                                    hedeflemek yerine, doğrudan genetik kök nedenlere müdahale eden bu yöntem, birçok
+                                    tedavinin mümkün olmadığı dönemleri geride bırakmaya hazırlanıyor.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="embla__slide">
+                        <article class="blog-card">
+                            <a href="haber-detay.html" class="card-image-link">
+                                <div class="image-wrapper">
+                                    <img src="assets/images/blog-2.webp" alt="">
+                                </div>
+                            </a>
+                            <div class="card-content">
+                                <h4 class="card-title">
+                                    <a href="haber-detay.html">Kişiselleştirilmiş Tıp Nedir? Genetiğimiz Sağlık Yolculuğumuzu Nasıl
+                                        Belirler?</a>
+                                </h4>
+                                <p class="card-excerpt">
+                                    Her insanın genetik yapısı benzersizdir. Bu benzersiz yapı, hastalık risklerimizi,
+                                    ilaçlara vereceğimiz yanıtı ve yaşam boyu sağlık profilimizi doğrudan etkiler.
+                                    Kişiselleştirilmiş tıp, tedavilerin herkes için tek tip uygulanması yerine, bireyin
+                                    genetik haritasına göre şekillendirilmesini temel alır.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="embla__slide">
+                        <article class="blog-card">
+                            <a href="haber-detay.html" class="card-image-link">
+                                <div class="image-wrapper">
+                                    <img src="assets/images/blog-3.webp" alt="">
+                                </div>
+                            </a>
+                            <div class="card-content">
+                                <h4 class="card-title">
+                                    <a href="haber-detay.html">Kanser Tedavisinde Moleküler Hedefleme: Onkolojide Yeni Bir Dönem</a>
+                                </h4>
+                                <p class="card-excerpt">
+                                    Kanser tedavisinde yıllardır kullanılan yöntemler—kemoterapi, radyoterapi ve
+                                    cerrahi—hala önemli rol oynasa da, modern tıp artık tümörleri daha akıllı ve hassas
+                                    yöntemlerle hedefliyor.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="embla__slide">
+                        <article class="blog-card">
+                            <a href="haber-detay.html" class="card-image-link">
+                                <div class="image-wrapper">
+                                    <img src="assets/images/blog-2.webp" alt="">
+                                </div>
+                            </a>
+                            <div class="card-content">
+                                <h4 class="card-title">
+                                    <a href="haber-detay.html">Kişiselleştirilmiş Tıp Nedir? Genetiğimiz Sağlık Yolculuğumuzu Nasıl
+                                        Belirler?</a>
+                                </h4>
+                                <p class="card-excerpt">
+                                    Her insanın genetik yapısı benzersizdir. Bu benzersiz yapı, hastalık risklerimizi,
+                                    ilaçlara vereceğimiz yanıtı ve yaşam boyu sağlık profilimizi doğrudan etkiler.
+                                    Kişiselleştirilmiş tıp, tedavilerin herkes için tek tip uygulanması yerine, bireyin
+                                    genetik haritasına göre şekillendirilmesini temel alır.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="embla__slide">
+                        <article class="blog-card">
+                            <a href="haber-detay.html" class="card-image-link">
+                                <div class="image-wrapper">
+                                    <img src="assets/images/blog-1.webp" alt="">
+                                </div>
+                            </a>
+                            <div class="card-content">
+                                <h4 class="card-title">
+                                    <a href="haber-detay.html">Gen Terapisi: Modern Tıbbın Geleceğini Şekillendiren Devrim</a>
+                                </h4>
+                                <p class="card-excerpt">
+                                    Gen terapisi, insan sağlığının geleceğini kökten değiştirecek en güçlü bilimsel
+                                    atılımlardan biri olarak kabul ediliyor. Hastalıkların yalnızca semptomlarını
+                                    hedeflemek yerine, doğrudan genetik kök nedenlere müdahale eden bu yöntem, birçok
+                                    tedavinin mümkün olmadığı dönemleri geride bırakmaya hazırlanıyor.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="row">
+            <div class="slider-controls" data-target="BlogCarouselEmbla">
+                <button class="nav-btn prev-btn" type="button" aria-label="Önceki">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+                <button class="nav-btn next-btn" type="button" aria-label="Sonraki">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+            </div>
+        </div>
+
+    </div>
+</section>
+    </main>
+    <footer class="main-footer pt-5 pb-4">
+    <div class="container">
+
+        <div class="row gy-4 align-items-center justify-content-between pb-4">
+            <div class="col-lg-3 col-md-12 text-center text-lg-start">
+                <a href="/">
+                    <img src="/assets/images/heal-genetix-logo.webp" alt="Heal Genetix Logo"
+                        class="footer-logo img-fluid">
+                </a>
+            </div>
+
+            <div class="col-lg-6 col-md-12">
+                <div class="d-flex flex-column flex-md-row align-items-center gap-4 gap-lg-5 justify-content-center">
+                    <div class="d-flex align-items-center gap-2 contact-text">
+                        <span class="text-uppercase fw-medium">Tel:</span>
+                        <a href="tel:03124442358" class="fw-bold text-decoration-none">0 312 444 23 58</a>
+                    </div>
+                    <div class="d-flex align-items-center gap-2 contact-text">
+                        <span class="text-uppercase fw-medium">Email:</span>
+                        <a href="mailto:info@healgenetix.com.tr"
+                            class="fw-bold text-decoration-none">info@healgenetix.com.tr</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-lg-3 col-md-12">
+                <div class="d-flex gap-3 justify-content-center justify-content-lg-end social-icons">
+                    <a href="#" aria-label="LinkedIn"><i class="icon-linkedin"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="icon-facebook"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="bi bi-youtube"></i></a>
+                    <a href="#" aria-label="Twitter"><i class="bi bi-twitter-x"></i></a>
+                </div>
+            </div>
+        </div>
+
+        <div class="border-top border-primary border-opacity-50 pt-5 pb-4">
+            <div class="row row-cols-2 row-cols-md-3 row-cols-lg-5 g-4">
+
+                <div class="col">
+                    <h5 class="footer-heading fw-bold mb-4">Kurumsal</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3 mb-0 footer-links">
+                        <li><a href="#">Hakkımızda</a></li>
+                        <li><a href="#">Misyon & Vizyon</a></li>
+                        <li><a href="#">Değerlerimiz</a></li>
+                        <li><a href="#">Yönetim Ekibi</a></li>
+                        <li><a href="#">Kalite Politikası (GMP / GLP)</a></li>
+                        <li><a href="#">Etik & Uyumluluk</a></li>
+                        <li><a href="#">KVKK / GDPR</a></li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h5 class="footer-heading fw-bold mb-4">Ürünler</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3 mb-0 footer-links">
+                        <li><a href="#">GenomX Therapeutics™</a></li>
+                        <li><a href="#">ImmuneRegen™</a></li>
+                        <li><a href="#">OncoGeneX™</a></li>
+                        <li><a href="#">NeuroHeal™</a></li>
+                        <li><a href="#">BioPatch™ Genetik Analiz</a></li>
+                        <li><a href="#">LabCell™ Araştırma Ürünleri</a></li>
+                        <li><a href="#">Tüm Ürünler</a></li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h5 class="footer-heading fw-bold mb-4">Ar-Ge & Klinik</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3 mb-0 footer-links">
+                        <li><a href="#">Ar-Ge Altyapısı</a></li>
+                        <li><a href="#">Klinik Pipeline</a></li>
+                        <li><a href="#">Faz I – Faz II – Faz III</a></li>
+                        <li><a href="#">Araştırma Ortaklıkları</a></li>
+                        <li><a href="#">Bilimsel Yayınlar</a></li>
+                        <li><a href="#">Laboratuvar Teknolojileri</a></li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h5 class="footer-heading fw-bold mb-4">Haber & Medya</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3 mb-0 footer-links">
+                        <li><a href="#">Basın Bültenleri</a></li>
+                        <li><a href="#">Duyurular</a></li>
+                        <li><a href="#">Etkinlikler</a></li>
+                        <li><a href="#">Bilimsel Makaleler</a></li>
+                        <li><a href="#">Blog Yazıları</a></li>
+                        <li><a href="#">Medya Kit</a></li>
+                    </ul>
+                </div>
+
+                <div class="col">
+                    <h5 class="footer-heading fw-bold mb-4">İletişim</h5>
+                    <ul class="list-unstyled d-flex flex-column gap-3 mb-0 footer-links">
+                        <li><a href="#">Merkez Ofis</a></li>
+                        <li><a href="#">Ar-Ge Laboratuvarı</a></li>
+                        <li><a href="#">Destek / Müşteri Hizmetleri</a></li>
+                        <li><a href="#">Klinik İş Birliği Başvuruları</a></li>
+                        <li><a href="#">İletişim Formu</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="border-top border-primary border-opacity-50 pt-4">
+            <div class="row gy-3 align-items-center mb-4">
+                <div class="col-lg-8 col-md-12 text-center text-lg-start">
+                    <ul
+                        class="list-unstyled d-flex flex-wrap justify-content-center justify-content-lg-start gap-4 mb-0 legal-links">
+                        <li><a href="#">Gizlilik Politikası</a></li>
+                        <li><a href="#">Kişisel Verilerin Korunması</a></li>
+                        <li><a href="#">Çerez Politikası</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-12 text-center text-lg-end">
+                    <a href="#" class="agency-link fw-medium text-decoration-none">Eliz Yazılım A.Ş.</a>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-12 text-center text-lg-start copyright-area">
+                    <p class="mb-1 fw-medium">© 2025 HealgenetiX. All Rights Reserved.</p>
+                    <p class="mb-0 text-muted small">Bu web sitesindeki içerikler yalnızca bilgilendirme amaçlıdır;
+                        profesyonel tıbbi tanı veya tedavi niteliği taşımaz.</p>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</footer>
+
+<script type="module" src="assets/js/main.js" defer></script>
+</body>
+
+</html>
